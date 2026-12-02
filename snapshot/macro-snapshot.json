@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T19:25:14.529090+00:00",
-  "dataCutoff": "2026-11-30",
+  "generatedAt": "2026-12-02T02:50:50.835385+00:00",
+  "dataCutoff": "2026-12-02",
   "latestObservation": "2026-10-01",
   "status": "ready",
   "source": "FRED \u00b7 BEA \u00b7 BLS \u00b7 EIA \u00b7 University of Michigan",
@@ -62,17 +62,17 @@
       "id": "DFII10",
       "label": "10Y real yield",
       "unit": "%",
-      "value": 2.73,
-      "change3m": 0.29000000000000004,
-      "latestObservation": "2026-11-25"
+      "value": 2.78,
+      "change3m": 0.33999999999999986,
+      "latestObservation": "2026-11-30"
     },
     "treasury_2y": {
       "id": "DGS2",
       "label": "2Y Treasury",
       "unit": "%",
-      "value": 4.61,
-      "change3m": 0.27000000000000046,
-      "latestObservation": "2026-11-25"
+      "value": 4.74,
+      "change3m": 0.40000000000000036,
+      "latestObservation": "2026-11-30"
     },
     "breakeven_10y": {
       "id": "T10YIE",
@@ -80,15 +80,15 @@
       "unit": "%",
       "value": 2.15,
       "change3m": -0.16000000000000014,
-      "latestObservation": "2026-11-27"
+      "latestObservation": "2026-11-30"
     },
     "broad_dollar": {
       "id": "DTWEXBGS",
       "label": "Broad US dollar",
       "unit": "index",
-      "value": 123.5978,
-      "change3m": 4.242210581447425,
-      "latestObservation": "2026-11-20"
+      "value": 123.9881,
+      "change3m": 4.571389052180241,
+      "latestObservation": "2026-11-27"
     },
     "fed_balance_sheet": {
       "id": "WALCL",
@@ -164,7 +164,7 @@
   "diagnostics": [
     {
       "model": "Naive",
-      "weight": 0.42069466034360975,
+      "weight": 0.42069465545669504,
       "mae": 0.275
     },
     {
@@ -174,12 +174,12 @@
     },
     {
       "model": "XGBoost",
-      "weight": 0.3022905456372959,
+      "weight": 0.3022905421257987,
       "mae": 0.383
     },
     {
       "model": "SARIMAX",
-      "weight": 0.2770147940190943,
+      "weight": 0.27701480241750615,
       "mae": 0.418
     }
   ],
