@@ -1,86 +1,86 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:50:50.835385+00:00",
-  "dataCutoff": "2026-12-02",
-  "latestObservation": "2026-10-01",
+  "generatedAt": "2026-12-03T07:39:06.464147+00:00",
+  "dataCutoff": "2026-12-03",
+  "latestObservation": "2026-11-01",
   "status": "ready",
   "source": "FRED \u00b7 BEA \u00b7 BLS \u00b7 EIA \u00b7 University of Michigan",
   "headline": {
-    "pce": 3.844588778464675,
-    "corePce": 3.26111744583808,
-    "shelter": 3.537576896052297,
-    "pressureScore": 86,
+    "pce": 3.6377835917060564,
+    "corePce": 3.100586512566461,
+    "shelter": 3.2885027573069214,
+    "pressureScore": 80,
     "regime": "Reflationary",
     "confidence": "High",
-    "forecast3m": 3.844588778464675,
-    "forecast6m": 3.844588778464675
+    "forecast3m": 3.6377835917060564,
+    "forecast6m": 3.6377835917060564
   },
   "forecast": [
     {
-      "date": "2026-11-01",
-      "estimate": 3.844588778464675,
-      "lower": 3.620337379221873,
-      "upper": 4.068840177707477
-    },
-    {
       "date": "2026-12-01",
-      "estimate": 3.844588778464675,
-      "lower": 3.527449408274361,
-      "upper": 4.161728148654989
+      "estimate": 3.6377835917060564,
+      "lower": 3.417233882929721,
+      "upper": 3.858333300482392
     },
     {
       "date": "2027-01-01",
-      "estimate": 3.844588778464675,
-      "lower": 3.456173961307729,
-      "upper": 4.2330035956216205
+      "estimate": 3.6377835917060564,
+      "lower": 3.325879202377126,
+      "upper": 3.9496879810349865
     },
     {
       "date": "2027-02-01",
-      "estimate": 3.844588778464675,
-      "lower": 3.396085979979071,
-      "upper": 4.293091576950278
+      "estimate": 3.6377835917060564,
+      "lower": 3.2557802905109234,
+      "upper": 4.019786892901189
     },
     {
       "date": "2027-03-01",
-      "estimate": 3.844588778464675,
-      "lower": 3.343147405708325,
-      "upper": 4.346030151221025
+      "estimate": 3.6377835917060564,
+      "lower": 3.196684174153385,
+      "upper": 4.078883009258727
     },
     {
       "date": "2027-04-01",
-      "estimate": 3.844588778464675,
-      "lower": 3.295287276214656,
-      "upper": 4.393890280714693
+      "estimate": 3.6377835917060564,
+      "lower": 3.144619450464388,
+      "upper": 4.130947732947725
+    },
+    {
+      "date": "2027-05-01",
+      "estimate": 3.6377835917060564,
+      "lower": 3.097549342284605,
+      "upper": 4.178017841127508
     }
   ],
   "forecastMeta": {
     "selectedModel": "Naive",
-    "brief": "The Naive approach expects PCE inflation to be 3.84% in three months and 3.84% in six months, versus the latest observed rate of 3.84%. The near-term direction is roughly unchanged, leaving the 3-month estimate +1.84 percentage points from the Federal Reserve's 2% objective. The current inflation environment is classified as reflationary, with a pressure score of 85/100. No model tested currently beats the naive 'no change' benchmark (0.28 MAE) on out-of-sample testing, so that benchmark is shown instead. The 3M interval is 3.46% to 4.23%, from temporal conformal calibration."
+    "brief": "The Naive approach expects PCE inflation to be 3.64% in three months and 3.64% in six months, versus the latest observed rate of 3.64%. The near-term direction is roughly unchanged, leaving the 3-month estimate +1.64 percentage points from the Federal Reserve's 2% objective. The current inflation environment is classified as reflationary, with a pressure score of 85/100. No model tested currently beats the naive 'no change' benchmark (0.27 MAE) on out-of-sample testing, so that benchmark is shown instead. The 3M interval is 3.26% to 4.02%, from temporal conformal calibration."
   },
   "transmission": {
     "real_yield_10y": {
       "id": "DFII10",
       "label": "10Y real yield",
       "unit": "%",
-      "value": 2.78,
-      "change3m": 0.33999999999999986,
-      "latestObservation": "2026-11-30"
+      "value": 2.88,
+      "change3m": -0.050000000000000266,
+      "latestObservation": "2026-12-01"
     },
     "treasury_2y": {
       "id": "DGS2",
       "label": "2Y Treasury",
       "unit": "%",
-      "value": 4.74,
-      "change3m": 0.40000000000000036,
-      "latestObservation": "2026-11-30"
+      "value": 4.84,
+      "change3m": -0.040000000000000036,
+      "latestObservation": "2026-12-01"
     },
     "breakeven_10y": {
       "id": "T10YIE",
       "label": "10Y breakeven",
       "unit": "%",
-      "value": 2.15,
-      "change3m": -0.16000000000000014,
-      "latestObservation": "2026-11-30"
+      "value": 2.16,
+      "change3m": -0.19999999999999973,
+      "latestObservation": "2026-12-02"
     },
     "broad_dollar": {
       "id": "DTWEXBGS",
@@ -103,84 +103,84 @@
     "gold": {
       "tone": "restrictive",
       "label": "Gold",
-      "score": -3,
+      "score": -2,
       "summary": "Real yields, the dollar and inflation expectations define the current backdrop."
     },
     "btc": {
-      "tone": "restrictive",
+      "tone": "mixed",
       "label": "Bitcoin",
-      "score": -3,
+      "score": -1,
       "summary": "Real yields, front-end rates, the dollar and liquidity define the current backdrop."
     },
     "eth": {
-      "tone": "restrictive",
+      "tone": "mixed",
       "label": "Ethereum",
-      "score": -3,
+      "score": -1,
       "summary": "Liquidity and risk appetite dominate, usually with higher beta than BTC."
     }
   },
   "drivers": [
     {
       "feature": "Pce Inflation L1",
-      "impact": -0.1705,
+      "impact": -0.1994,
       "direction": "down"
     },
     {
       "feature": "Pce Inflation L6",
-      "impact": -0.1216,
-      "direction": "down"
-    },
-    {
-      "feature": "Core Pce Inflation L3",
-      "impact": 0.0775,
-      "direction": "up"
-    },
-    {
-      "feature": "Inflation Expectations L6",
-      "impact": -0.0705,
-      "direction": "down"
-    },
-    {
-      "feature": "Consumption Growth L12",
-      "impact": -0.0563,
+      "impact": -0.1275,
       "direction": "down"
     },
     {
       "feature": "Shelter Inflation L3",
-      "impact": 0.05,
+      "impact": 0.1104,
       "direction": "up"
     },
     {
-      "feature": "Oil Yoy L6",
-      "impact": -0.0486,
+      "feature": "Inflation Expectations L6",
+      "impact": -0.0765,
       "direction": "down"
     },
     {
-      "feature": "Core Pce Inflation L1",
-      "impact": 0.0478,
+      "feature": "Oil Yoy L6",
+      "impact": -0.072,
+      "direction": "down"
+    },
+    {
+      "feature": "Consumption Growth L12",
+      "impact": -0.059,
+      "direction": "down"
+    },
+    {
+      "feature": "Core Pce Inflation L6",
+      "impact": 0.059,
+      "direction": "up"
+    },
+    {
+      "feature": "Core Pce Inflation L3",
+      "impact": 0.0514,
       "direction": "up"
     }
   ],
   "diagnostics": [
     {
       "model": "Naive",
-      "weight": 0.42069465545669504,
-      "mae": 0.275
+      "weight": 0.4321681319800481,
+      "mae": 0.265
     },
     {
       "model": "Ensemble",
       "weight": 0,
-      "mae": 0.297
-    },
-    {
-      "model": "XGBoost",
-      "weight": 0.3022905421257987,
-      "mae": 0.383
+      "mae": 0.295
     },
     {
       "model": "SARIMAX",
-      "weight": 0.27701480241750615,
-      "mae": 0.418
+      "weight": 0.2890754778387409,
+      "mae": 0.397
+    },
+    {
+      "model": "XGBoost",
+      "weight": 0.2787563901812111,
+      "mae": 0.411
     }
   ],
   "diagnosticMeta": {
@@ -198,49 +198,49 @@
       "FRED ID": "PCEPI",
       "Source": "BEA",
       "Frequency": "Monthly",
-      "Latest": "2026-10"
+      "Latest": "2026-11"
     },
     {
       "Variable": "Core PCE Price Index",
       "FRED ID": "PCEPILFE",
       "Source": "BEA",
       "Frequency": "Monthly",
-      "Latest": "2026-10"
+      "Latest": "2026-11"
     },
     {
       "Variable": "CPI Shelter",
       "FRED ID": "CUSR0000SAH1",
       "Source": "BLS",
       "Frequency": "Monthly",
-      "Latest": "2026-10"
+      "Latest": "2026-11"
     },
     {
       "Variable": "Unemployment Rate",
       "FRED ID": "UNRATE",
       "Source": "BLS",
       "Frequency": "Monthly",
-      "Latest": "2026-10"
+      "Latest": "2026-11"
     },
     {
       "Variable": "Real Personal Consumption Expenditures",
       "FRED ID": "DPCERA3M086SBEA",
       "Source": "BEA",
       "Frequency": "Monthly",
-      "Latest": "2026-10"
+      "Latest": "2026-11"
     },
     {
       "Variable": "1-Year Inflation Expectations",
       "FRED ID": "MICH",
       "Source": "University of Michigan",
       "Frequency": "Monthly",
-      "Latest": "2026-10"
+      "Latest": "2026-11"
     },
     {
       "Variable": "WTI Crude Oil Price",
       "FRED ID": "WTISPLC",
       "Source": "EIA / FRED",
       "Frequency": "Monthly",
-      "Latest": "2026-10"
+      "Latest": "2026-11"
     }
   ],
   "disclaimer": "Macro context and model research only. Not an entry signal or investment advice."
