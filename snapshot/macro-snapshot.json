@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:58:18.432458+00:00",
-  "dataCutoff": "2026-12-04",
+  "generatedAt": "2026-12-05T15:43:59.170459+00:00",
+  "dataCutoff": "2026-12-05",
   "latestObservation": "2026-11-01",
   "status": "ready",
   "source": "FRED \u00b7 BEA \u00b7 BLS \u00b7 EIA \u00b7 University of Michigan",
@@ -62,9 +62,9 @@
       "id": "DFII10",
       "label": "10Y real yield",
       "unit": "%",
-      "value": 2.91,
-      "change3m": -0.020000000000000018,
-      "latestObservation": "2026-12-02"
+      "value": 2.95,
+      "change3m": 0.020000000000000018,
+      "latestObservation": "2026-12-03"
     },
     "treasury_2y": {
       "id": "DGS2",
@@ -72,15 +72,15 @@
       "unit": "%",
       "value": 4.86,
       "change3m": -0.019999999999999574,
-      "latestObservation": "2026-12-02"
+      "latestObservation": "2026-12-03"
     },
     "breakeven_10y": {
       "id": "T10YIE",
       "label": "10Y breakeven",
       "unit": "%",
-      "value": 2.13,
-      "change3m": -0.22999999999999998,
-      "latestObservation": "2026-12-03"
+      "value": 2.11,
+      "change3m": -0.25,
+      "latestObservation": "2026-12-04"
     },
     "broad_dollar": {
       "id": "DTWEXBGS",
