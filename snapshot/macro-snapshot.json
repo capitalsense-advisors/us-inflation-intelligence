@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:43:59.170459+00:00",
-  "dataCutoff": "2026-12-05",
+  "generatedAt": "2026-12-06T15:46:21.095532+00:00",
+  "dataCutoff": "2026-12-06",
   "latestObservation": "2026-11-01",
   "status": "ready",
   "source": "FRED \u00b7 BEA \u00b7 BLS \u00b7 EIA \u00b7 University of Michigan",
@@ -164,7 +164,7 @@
   "diagnostics": [
     {
       "model": "Naive",
-      "weight": 0.4321673916290597,
+      "weight": 0.4321681319800481,
       "mae": 0.265
     },
     {
@@ -174,12 +174,12 @@
     },
     {
       "model": "SARIMAX",
-      "weight": 0.28907669572972733,
+      "weight": 0.2890754778387409,
       "mae": 0.397
     },
     {
       "model": "XGBoost",
-      "weight": 0.2787559126412129,
+      "weight": 0.2787563901812111,
       "mae": 0.411
     }
   ],
