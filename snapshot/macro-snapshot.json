@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T21:14:44.740096+00:00",
-  "dataCutoff": "2026-12-09",
+  "generatedAt": "2026-12-10T23:00:07.685634+00:00",
+  "dataCutoff": "2026-12-10",
   "latestObservation": "2026-11-01",
   "status": "ready",
   "source": "FRED \u00b7 BEA \u00b7 BLS \u00b7 EIA \u00b7 University of Michigan",
   "headline": {
     "pce": 3.6377835917060564,
     "corePce": 3.100586512566461,
-    "shelter": 3.2885027573069214,
-    "pressureScore": 80,
+    "shelter": 3.7100262021643626,
+    "pressureScore": 81,
     "regime": "Reflationary",
     "confidence": "High",
     "forecast3m": 3.6377835917060564,
@@ -62,17 +62,17 @@
       "id": "DFII10",
       "label": "10Y real yield",
       "unit": "%",
-      "value": 2.89,
-      "change3m": -0.040000000000000036,
-      "latestObservation": "2026-12-07"
+      "value": 2.81,
+      "change3m": -0.1200000000000001,
+      "latestObservation": "2026-12-09"
     },
     "treasury_2y": {
       "id": "DGS2",
       "label": "2Y Treasury",
       "unit": "%",
-      "value": 4.79,
-      "change3m": -0.08999999999999986,
-      "latestObservation": "2026-12-07"
+      "value": 4.78,
+      "change3m": -0.09999999999999964,
+      "latestObservation": "2026-12-09"
     },
     "breakeven_10y": {
       "id": "T10YIE",
@@ -80,7 +80,7 @@
       "unit": "%",
       "value": 2.13,
       "change3m": -0.22999999999999998,
-      "latestObservation": "2026-12-08"
+      "latestObservation": "2026-12-10"
     },
     "broad_dollar": {
       "id": "DTWEXBGS",
@@ -94,28 +94,28 @@
       "id": "WALCL",
       "label": "Fed balance sheet",
       "unit": "USD millions",
-      "value": 6737773.0,
-      "change3m": -0.07797680301335763,
-      "latestObservation": "2026-12-02"
+      "value": 6743107.0,
+      "change3m": 0.001127089583308205,
+      "latestObservation": "2026-12-09"
     }
   },
   "assetContext": {
     "gold": {
-      "tone": "restrictive",
+      "tone": "mixed",
       "label": "Gold",
-      "score": -2,
+      "score": -1,
       "summary": "Real yields, the dollar and inflation expectations define the current backdrop."
     },
     "btc": {
       "tone": "mixed",
       "label": "Bitcoin",
-      "score": -1,
+      "score": 0,
       "summary": "Real yields, front-end rates, the dollar and liquidity define the current backdrop."
     },
     "eth": {
       "tone": "mixed",
       "label": "Ethereum",
-      "score": -1,
+      "score": 0,
       "summary": "Liquidity and risk appetite dominate, usually with higher beta than BTC."
     }
   },
