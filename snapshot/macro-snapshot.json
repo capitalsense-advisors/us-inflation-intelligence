@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T21:51:56.852159+00:00",
-  "dataCutoff": "2026-12-13",
+  "generatedAt": "2026-12-15T02:01:31.651508+00:00",
+  "dataCutoff": "2026-12-15",
   "latestObservation": "2026-11-01",
   "status": "ready",
   "source": "FRED \u00b7 BEA \u00b7 BLS \u00b7 EIA \u00b7 University of Michigan",
@@ -62,33 +62,33 @@
       "id": "DFII10",
       "label": "10Y real yield",
       "unit": "%",
-      "value": 2.8,
-      "change3m": -0.13000000000000034,
-      "latestObservation": "2026-12-10"
+      "value": 2.79,
+      "change3m": -0.14000000000000012,
+      "latestObservation": "2026-12-11"
     },
     "treasury_2y": {
       "id": "DGS2",
       "label": "2Y Treasury",
       "unit": "%",
-      "value": 4.78,
-      "change3m": -0.09999999999999964,
-      "latestObservation": "2026-12-10"
+      "value": 4.74,
+      "change3m": -0.13999999999999968,
+      "latestObservation": "2026-12-11"
     },
     "breakeven_10y": {
       "id": "T10YIE",
       "label": "10Y breakeven",
       "unit": "%",
-      "value": 2.09,
-      "change3m": -0.27,
-      "latestObservation": "2026-12-11"
+      "value": 2.08,
+      "change3m": -0.2799999999999998,
+      "latestObservation": "2026-12-14"
     },
     "broad_dollar": {
       "id": "DTWEXBGS",
       "label": "Broad US dollar",
       "unit": "index",
-      "value": 124.5892,
-      "change3m": 2.9924121243985136,
-      "latestObservation": "2026-12-04"
+      "value": 125.1602,
+      "change3m": 3.464432711440013,
+      "latestObservation": "2026-12-11"
     },
     "fed_balance_sheet": {
       "id": "WALCL",
@@ -164,7 +164,7 @@
   "diagnostics": [
     {
       "model": "Naive",
-      "weight": 0.4321673916290597,
+      "weight": 0.4321681319800481,
       "mae": 0.265
     },
     {
@@ -174,12 +174,12 @@
     },
     {
       "model": "SARIMAX",
-      "weight": 0.28907669572972733,
+      "weight": 0.2890754778387409,
       "mae": 0.397
     },
     {
       "model": "XGBoost",
-      "weight": 0.2787559126412129,
+      "weight": 0.2787563901812111,
       "mae": 0.411
     }
   ],
