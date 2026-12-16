@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T02:01:31.651508+00:00",
-  "dataCutoff": "2026-12-15",
+  "generatedAt": "2026-12-16T02:28:44.261649+00:00",
+  "dataCutoff": "2026-12-16",
   "latestObservation": "2026-11-01",
   "status": "ready",
   "source": "FRED \u00b7 BEA \u00b7 BLS \u00b7 EIA \u00b7 University of Michigan",
@@ -62,25 +62,25 @@
       "id": "DFII10",
       "label": "10Y real yield",
       "unit": "%",
-      "value": 2.79,
-      "change3m": -0.14000000000000012,
-      "latestObservation": "2026-12-11"
+      "value": 2.78,
+      "change3m": -0.15000000000000036,
+      "latestObservation": "2026-12-14"
     },
     "treasury_2y": {
       "id": "DGS2",
       "label": "2Y Treasury",
       "unit": "%",
-      "value": 4.74,
-      "change3m": -0.13999999999999968,
-      "latestObservation": "2026-12-11"
+      "value": 4.72,
+      "change3m": -0.16000000000000014,
+      "latestObservation": "2026-12-14"
     },
     "breakeven_10y": {
       "id": "T10YIE",
       "label": "10Y breakeven",
       "unit": "%",
-      "value": 2.08,
-      "change3m": -0.2799999999999998,
-      "latestObservation": "2026-12-14"
+      "value": 2.07,
+      "change3m": -0.29000000000000004,
+      "latestObservation": "2026-12-15"
     },
     "broad_dollar": {
       "id": "DTWEXBGS",
@@ -109,13 +109,13 @@
     "btc": {
       "tone": "mixed",
       "label": "Bitcoin",
-      "score": 0,
+      "score": 1,
       "summary": "Real yields, front-end rates, the dollar and liquidity define the current backdrop."
     },
     "eth": {
       "tone": "mixed",
       "label": "Ethereum",
-      "score": 0,
+      "score": 1,
       "summary": "Liquidity and risk appetite dominate, usually with higher beta than BTC."
     }
   },
