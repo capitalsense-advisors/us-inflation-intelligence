@@ -1,86 +1,86 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T14:14:19.243976+00:00",
-  "dataCutoff": "2026-12-22",
+  "generatedAt": "2026-12-23T13:58:20.217613+00:00",
+  "dataCutoff": "2026-12-23",
   "latestObservation": "2026-11-01",
   "status": "ready",
   "source": "FRED \u00b7 BEA \u00b7 BLS \u00b7 EIA \u00b7 University of Michigan",
   "headline": {
-    "pce": 3.6377835917060564,
-    "corePce": 3.100586512566461,
+    "pce": 3.750244054824492,
+    "corePce": 3.4130791517159587,
     "shelter": 3.7100262021643626,
-    "pressureScore": 78,
+    "pressureScore": 80,
     "regime": "Reflationary",
     "confidence": "High",
-    "forecast3m": 3.6377835917060564,
-    "forecast6m": 3.6377835917060564
+    "forecast3m": 3.750244054824492,
+    "forecast6m": 3.750244054824492
   },
   "forecast": [
     {
       "date": "2026-12-01",
-      "estimate": 3.6377835917060564,
-      "lower": 3.417233882929721,
-      "upper": 3.858333300482392
+      "estimate": 3.750244054824492,
+      "lower": 3.5296943460481565,
+      "upper": 3.9707937636008275
     },
     {
       "date": "2027-01-01",
-      "estimate": 3.6377835917060564,
-      "lower": 3.325879202377126,
-      "upper": 3.9496879810349865
+      "estimate": 3.750244054824492,
+      "lower": 3.438339665495562,
+      "upper": 4.062148444153422
     },
     {
       "date": "2027-02-01",
-      "estimate": 3.6377835917060564,
-      "lower": 3.2557802905109234,
-      "upper": 4.019786892901189
+      "estimate": 3.750244054824492,
+      "lower": 3.368240753629359,
+      "upper": 4.132247356019625
     },
     {
       "date": "2027-03-01",
-      "estimate": 3.6377835917060564,
-      "lower": 3.196684174153385,
-      "upper": 4.078883009258727
+      "estimate": 3.750244054824492,
+      "lower": 3.3091446372718205,
+      "upper": 4.191343472377163
     },
     {
       "date": "2027-04-01",
-      "estimate": 3.6377835917060564,
-      "lower": 3.144619450464388,
-      "upper": 4.130947732947725
+      "estimate": 3.750244054824492,
+      "lower": 3.2570799135828237,
+      "upper": 4.24340819606616
     },
     {
       "date": "2027-05-01",
-      "estimate": 3.6377835917060564,
-      "lower": 3.097549342284605,
-      "upper": 4.178017841127508
+      "estimate": 3.750244054824492,
+      "lower": 3.2100098054030406,
+      "upper": 4.290478304245943
     }
   ],
   "forecastMeta": {
     "selectedModel": "Naive",
-    "brief": "The Naive approach expects PCE inflation to be 3.64% in three months and 3.64% in six months, versus the latest observed rate of 3.64%. The near-term direction is roughly unchanged, leaving the 3-month estimate +1.64 percentage points from the Federal Reserve's 2% objective. The current inflation environment is classified as reflationary, with a pressure score of 85/100. No model tested currently beats the naive 'no change' benchmark (0.27 MAE) on out-of-sample testing, so that benchmark is shown instead. The 3M interval is 3.26% to 4.02%, from temporal conformal calibration."
+    "brief": "The Naive approach expects PCE inflation to be 3.75% in three months and 3.75% in six months, versus the latest observed rate of 3.75%. The near-term direction is roughly unchanged, leaving the 3-month estimate +1.75 percentage points from the Federal Reserve's 2% objective. The current inflation environment is classified as reflationary, with a pressure score of 85/100. No model tested currently beats the naive 'no change' benchmark (0.27 MAE) on out-of-sample testing, so that benchmark is shown instead. The 3M interval is 3.37% to 4.13%, from temporal conformal calibration."
   },
   "transmission": {
     "real_yield_10y": {
       "id": "DFII10",
       "label": "10Y real yield",
       "unit": "%",
-      "value": 2.84,
-      "change3m": -0.0900000000000003,
-      "latestObservation": "2026-12-18"
+      "value": 2.87,
+      "change3m": -0.06000000000000005,
+      "latestObservation": "2026-12-21"
     },
     "treasury_2y": {
       "id": "DGS2",
       "label": "2Y Treasury",
       "unit": "%",
-      "value": 4.81,
-      "change3m": -0.07000000000000028,
-      "latestObservation": "2026-12-18"
+      "value": 4.86,
+      "change3m": -0.019999999999999574,
+      "latestObservation": "2026-12-21"
     },
     "breakeven_10y": {
       "id": "T10YIE",
       "label": "10Y breakeven",
       "unit": "%",
-      "value": 2.15,
-      "change3m": -0.20999999999999996,
-      "latestObservation": "2026-12-21"
+      "value": 2.16,
+      "change3m": -0.19999999999999973,
+      "latestObservation": "2026-12-22"
     },
     "broad_dollar": {
       "id": "DTWEXBGS",
@@ -122,65 +122,65 @@
   "drivers": [
     {
       "feature": "Pce Inflation L1",
-      "impact": -0.1994,
+      "impact": -0.1656,
       "direction": "down"
     },
     {
       "feature": "Pce Inflation L6",
-      "impact": -0.1275,
+      "impact": -0.1335,
       "direction": "down"
     },
     {
       "feature": "Shelter Inflation L3",
-      "impact": 0.1104,
+      "impact": 0.1115,
       "direction": "up"
     },
     {
       "feature": "Inflation Expectations L6",
-      "impact": -0.0765,
+      "impact": -0.0774,
       "direction": "down"
     },
     {
       "feature": "Oil Yoy L6",
-      "impact": -0.072,
-      "direction": "down"
-    },
-    {
-      "feature": "Consumption Growth L12",
-      "impact": -0.059,
+      "impact": -0.0743,
       "direction": "down"
     },
     {
       "feature": "Core Pce Inflation L6",
-      "impact": 0.059,
+      "impact": 0.0624,
       "direction": "up"
     },
     {
+      "feature": "Consumption Growth L12",
+      "impact": -0.0596,
+      "direction": "down"
+    },
+    {
       "feature": "Core Pce Inflation L3",
-      "impact": 0.0514,
+      "impact": 0.0539,
       "direction": "up"
     }
   ],
   "diagnostics": [
     {
       "model": "Naive",
-      "weight": 0.4321673916290597,
-      "mae": 0.265
+      "weight": 0.43096182642281744,
+      "mae": 0.27
     },
     {
       "model": "Ensemble",
       "weight": 0,
-      "mae": 0.295
+      "mae": 0.301
     },
     {
       "model": "SARIMAX",
-      "weight": 0.28907669572972733,
-      "mae": 0.397
+      "weight": 0.28925735924095447,
+      "mae": 0.403
     },
     {
       "model": "XGBoost",
-      "weight": 0.2787559126412129,
-      "mae": 0.411
+      "weight": 0.2797808143362282,
+      "mae": 0.416
     }
   ],
   "diagnosticMeta": {
