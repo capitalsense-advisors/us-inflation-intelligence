@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T16:53:10.353303+00:00",
-  "dataCutoff": "2026-12-28",
+  "generatedAt": "2026-12-29T15:09:39.797093+00:00",
+  "dataCutoff": "2026-12-29",
   "latestObservation": "2026-11-01",
   "status": "ready",
   "source": "FRED \u00b7 BEA \u00b7 BLS \u00b7 EIA \u00b7 University of Michigan",
@@ -62,9 +62,9 @@
       "id": "DFII10",
       "label": "10Y real yield",
       "unit": "%",
-      "value": 2.86,
-      "change3m": -0.07000000000000028,
-      "latestObservation": "2026-12-22"
+      "value": 2.87,
+      "change3m": -0.06000000000000005,
+      "latestObservation": "2026-12-24"
     },
     "treasury_2y": {
       "id": "DGS2",
@@ -72,7 +72,7 @@
       "unit": "%",
       "value": 4.85,
       "change3m": -0.03000000000000025,
-      "latestObservation": "2026-12-22"
+      "latestObservation": "2026-12-24"
     },
     "breakeven_10y": {
       "id": "T10YIE",
@@ -80,23 +80,23 @@
       "unit": "%",
       "value": 2.17,
       "change3m": -0.18999999999999995,
-      "latestObservation": "2026-12-24"
+      "latestObservation": "2026-12-28"
     },
     "broad_dollar": {
       "id": "DTWEXBGS",
       "label": "Broad US dollar",
       "unit": "index",
-      "value": 125.8799,
-      "change3m": 4.059377048556945,
-      "latestObservation": "2026-12-18"
+      "value": 125.3748,
+      "change3m": 3.6418330931897502,
+      "latestObservation": "2026-12-24"
     },
     "fed_balance_sheet": {
       "id": "WALCL",
       "label": "Fed balance sheet",
       "unit": "USD millions",
-      "value": 6749679.0,
-      "change3m": 0.09859067828696944,
-      "latestObservation": "2026-12-16"
+      "value": 6758063.0,
+      "change3m": 0.22292645547676848,
+      "latestObservation": "2026-12-23"
     }
   },
   "assetContext": {
@@ -164,7 +164,7 @@
   "diagnostics": [
     {
       "model": "Naive",
-      "weight": 0.4309625542460389,
+      "weight": 0.43096182642281744,
       "mae": 0.27
     },
     {
@@ -174,12 +174,12 @@
     },
     {
       "model": "SARIMAX",
-      "weight": 0.28925615891422785,
+      "weight": 0.28925735924095447,
       "mae": 0.403
     },
     {
       "model": "XGBoost",
-      "weight": 0.27978128683973336,
+      "weight": 0.2797808143362282,
       "mae": 0.416
     }
   ],
