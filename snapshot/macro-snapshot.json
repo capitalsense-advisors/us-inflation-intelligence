@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:41:13.512943+00:00",
-  "dataCutoff": "2026-12-31",
+  "generatedAt": "2027-01-01T15:04:49.583324+00:00",
+  "dataCutoff": "2027-01-01",
   "latestObservation": "2026-11-01",
   "status": "ready",
   "source": "FRED \u00b7 BEA \u00b7 BLS \u00b7 EIA \u00b7 University of Michigan",
@@ -62,25 +62,25 @@
       "id": "DFII10",
       "label": "10Y real yield",
       "unit": "%",
-      "value": 2.89,
-      "change3m": -0.040000000000000036,
-      "latestObservation": "2026-12-29"
+      "value": 2.9,
+      "change3m": -0.03000000000000025,
+      "latestObservation": "2026-12-30"
     },
     "treasury_2y": {
       "id": "DGS2",
       "label": "2Y Treasury",
       "unit": "%",
-      "value": 4.85,
-      "change3m": -0.03000000000000025,
-      "latestObservation": "2026-12-29"
+      "value": 4.83,
+      "change3m": -0.04999999999999982,
+      "latestObservation": "2026-12-30"
     },
     "breakeven_10y": {
       "id": "T10YIE",
       "label": "10Y breakeven",
       "unit": "%",
-      "value": 2.16,
-      "change3m": -0.19999999999999973,
-      "latestObservation": "2026-12-30"
+      "value": 2.2,
+      "change3m": -0.1599999999999997,
+      "latestObservation": "2026-12-31"
     },
     "broad_dollar": {
       "id": "DTWEXBGS",
@@ -94,9 +94,9 @@
       "id": "WALCL",
       "label": "Fed balance sheet",
       "unit": "USD millions",
-      "value": 6758063.0,
-      "change3m": 0.22292645547676848,
-      "latestObservation": "2026-12-23"
+      "value": 6750637.0,
+      "change3m": 0.11279793908702818,
+      "latestObservation": "2026-12-30"
     }
   },
   "assetContext": {
